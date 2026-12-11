@@ -1,6 +1,6 @@
-# Computer Network Design for Insurance Company (Cisco Packet Tracer)
+# Computer Network Design in Cisco Packet Tracer
 
-This project focuses on designing and implementing a computer network for an insurance company using **Cisco Packet Tracer**. It serves as coursework for my third year of university and is based on the territory of **Armenia**.
+This project focuses on designing and implementing a computer network for a multi-office company using **Cisco Packet Tracer**. It serves as coursework for my third year of university and is based on the territory of **Armenia**.
 
 The company is fictional: the offices, branches and network were designed for the Distributed Information Systems course and do not describe any real organization.  
 
